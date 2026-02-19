@@ -1,5 +1,8 @@
-files/*
-/Users/subrat/Desktop/aws/logs/*
-.DS_Store
-.env.env
+# Ignore environment file
 .env
+
+# Ignore generated data and outputs
+files/*
+
+# Ignore logs
+logs/*
